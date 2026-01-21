@@ -1,0 +1,45 @@
+{
+    "name": "naviisml/laravel-reaper",
+    "description": "Automatic, rule-based purging of Eloquent models.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Navi Ismail",
+            "email": "contact@navel.dev"
+        }
+    ],
+    "require": {
+        "naviisml/laravel-package": "*"
+    },
+    "require-dev": {
+        "pestphp/pest": "^4.2",
+        "pestphp/pest-plugin-laravel": "^4.0",
+        "orchestra/testbench": "^9.0"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Naviisml\\Reaper\\ReaperServiceProvider"
+            ],
+            "aliases": []
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Naviisml\\Reaper\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Naviisml\\Reaper\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
